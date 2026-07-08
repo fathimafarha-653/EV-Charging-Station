@@ -1,0 +1,195 @@
+.page {
+  min-height: 100vh;
+  padding: 32px 20px 50px;
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(74, 222, 128, 0.08), transparent 30%),
+    linear-gradient(180deg, #f6fbf7 0%, #edf5ef 100%);
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 7px 14px;
+  background: #eaf7ec;
+  color: #1f5d31;
+  border: 1px solid #cfe7d4;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  color: #1a2e1a;
+  letter-spacing: -0.6px;
+}
+
+.subtitle {
+  max-width: 700px;
+  margin: 10px auto 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #607060;
+}
+
+.statsRow {
+  margin-bottom: 24px;
+}
+
+.statCard {
+  width: 260px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dfeadf;
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 18px 50px rgba(30, 50, 30, 0.08);
+}
+
+.statLabel {
+  display: block;
+  font-size: 14px;
+  color: #6a7a6a;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.statValue {
+  margin: 0;
+  font-size: 30px;
+  color: #1a2e1a;
+  font-weight: 800;
+}
+
+.tableCard,
+.loadingCard {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dfeadf;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 50px rgba(30, 50, 30, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.loadingCard {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #375137;
+}
+
+.tableHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1d331d;
+}
+
+.countBadge {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eef7ef;
+  color: #1d5b30;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid #d9e9dc;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 30px 14px;
+}
+
+.emptyState h3 {
+  margin: 0 0 8px;
+  color: #1a2e1a;
+}
+
+.emptyState p {
+  margin: 0;
+  color: #6a7a6a;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.bookingTable {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.bookingTable thead tr {
+  background: #f2f8f3;
+}
+
+.bookingTable th,
+.bookingTable td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e6efe6;
+  font-size: 14px;
+}
+
+.bookingTable th {
+  color: #284028;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bookingTable tbody tr:hover {
+  background: #fbfefb;
+}
+
+.userCell {
+  font-weight: 700;
+  color: #1a2e1a;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 22px 14px 40px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .tableCard,
+  .loadingCard,
+  .statCard {
+    padding: 18px 16px;
+    border-radius: 20px;
+  }
+
+  .tableHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .statCard {
+    width: 100%;
+  }
+}

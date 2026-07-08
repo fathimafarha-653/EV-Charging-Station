@@ -1,0 +1,241 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 72px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid #e6efe6;
+  box-shadow: 0 4px 18px rgba(20, 40, 20, 0.05);
+  box-sizing: border-box;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logoText {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  color: #1a2e1a;
+  letter-spacing: -0.3px;
+}
+
+.logoIcon {
+  width: 38px;
+  height: 38px;
+  background: linear-gradient(135deg, #1a2e1a, #2d4a2d);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 18px rgba(26, 46, 26, 0.2);
+}
+
+.logoIcon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navLink {
+  padding: 9px 16px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4f5f4f;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.navLink:hover {
+  background: #eef5ee;
+  color: #1a2e1a;
+}
+
+.active {
+  background: #edf6ed;
+  color: #1a2e1a;
+  font-weight: 600;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdownBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4f5f4f;
+  background: transparent;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dropdownBtn:hover {
+  background: #eef5ee;
+  color: #1a2e1a;
+}
+
+.dropdownArrow {
+  font-size: 11px;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 220px;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid #e3ece3;
+  border-radius: 16px;
+  box-shadow: 0 18px 35px rgba(20, 40, 20, 0.1);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dropdownItem {
+  padding: 10px 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4f5f4f;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.dropdownItem:hover {
+  background: #eef5ee;
+  color: #1a2e1a;
+}
+
+.dropdownActive {
+  background: #edf6ed;
+  color: #1a2e1a;
+  font-weight: 600;
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.userBadge {
+  padding: 8px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f3a21;
+  background: #eff6f0;
+  border: 1px solid #d7e5d9;
+  border-radius: 999px;
+}
+
+.btnLogout {
+  padding: 9px 18px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1a2e1a, #2d4a2d);
+  border: 1px solid #1a2e1a;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(26, 46, 26, 0.18);
+  transition: all 0.2s ease;
+}
+
+.btnLogout:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, #243b24, #345634);
+}
+
+@media (max-width: 1100px) {
+  .navbar {
+    padding: 12px 1.2rem;
+    height: auto;
+    min-height: 72px;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .navLinks {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .navActions {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .logoText {
+    font-size: 17px;
+  }
+
+  .navLink,
+  .dropdownBtn,
+  .btnLogout {
+    font-size: 13px;
+  }
+
+  .navLinks {
+    gap: 8px;
+  }
+
+  .dropdownMenu {
+    min-width: 200px;
+  }
+
+  .userBadge {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 12px 1rem;
+  }
+
+  .navActions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .navLinks {
+    justify-content: flex-start;
+  }
+}

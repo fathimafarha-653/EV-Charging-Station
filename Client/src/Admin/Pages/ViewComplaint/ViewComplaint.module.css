@@ -1,0 +1,236 @@
+.page {
+  min-height: 100vh;
+  padding: 30px 20px 50px;
+  background:
+    radial-gradient(circle at top left, rgba(74, 222, 128, 0.08), transparent 30%),
+    linear-gradient(180deg, #f6fbf7 0%, #edf5ef 100%);
+}
+
+.wrapper {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 7px 14px;
+  background: #eaf7ec;
+  color: #1f5d31;
+  border: 1px solid #cfe7d4;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a2e1a;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  max-width: 700px;
+  margin: 10px auto 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #607060;
+}
+
+.loadingCard,
+.summaryCard,
+.tableCard {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dfeadf;
+  border-radius: 24px;
+  box-shadow: 0 18px 50px rgba(30, 50, 30, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.loadingCard {
+  padding: 28px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: #355235;
+}
+
+.summaryCard {
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.summaryItem h4 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: #486048;
+  font-weight: 700;
+}
+
+.summaryItem span {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1d331d;
+}
+
+.tableCard {
+  padding: 26px;
+}
+
+.tableHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  gap: 12px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1d331d;
+}
+
+.countBadge {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eef7ef;
+  color: #1d5b30;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid #d9e9dc;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.complaintTable {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+}
+
+.complaintTable thead tr {
+  background: #f2f8f3;
+}
+
+.complaintTable th,
+.complaintTable td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e6efe6;
+  font-size: 14px;
+  vertical-align: top;
+}
+
+.complaintTable th {
+  color: #284028;
+  font-weight: 700;
+}
+
+.complaintTable tbody tr:hover {
+  background: #fbfefb;
+}
+
+.userName {
+  font-weight: 700;
+  color: #1a2e1a;
+}
+
+.complaintTitle {
+  font-weight: 700;
+  color: #1d331d;
+}
+
+.complaintContent {
+  color: #4f5f4f;
+  line-height: 1.6;
+  min-width: 220px;
+}
+
+.replyInput {
+  width: 100%;
+  min-width: 220px;
+  padding: 12px 14px;
+  border: 1px solid #d5e2d5;
+  border-radius: 14px;
+  background: #fcfffc;
+  font-size: 14px;
+  color: #1a2e1a;
+  outline: none;
+  transition: all 0.2s ease;
+  resize: vertical;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.replyInput:focus {
+  border-color: #66bb7a;
+  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.12);
+}
+
+.replyBtn {
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 11px 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #1a2e1a, #2f5a35);
+  box-shadow: 0 12px 24px rgba(26, 46, 26, 0.16);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.replyBtn:hover {
+  transform: translateY(-2px);
+}
+
+.emptyState {
+  text-align: center;
+  padding: 28px 10px;
+  color: #6c7b6c;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 20px 14px 40px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .summaryCard,
+  .tableCard {
+    padding: 18px 14px;
+    border-radius: 20px;
+  }
+
+  .tableHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .complaintTable th,
+  .complaintTable td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .replyBtn {
+    width: 100%;
+  }
+}

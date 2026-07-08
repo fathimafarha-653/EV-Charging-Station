@@ -1,0 +1,59 @@
+.page {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #dfe9e3, #e8f0ea);
+}
+
+/* Heading */
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 36px;
+    color: #1f3526;
+}
+
+.header p {
+    color: #7a8b7e;
+}
+
+/* Card */
+
+.card {
+    width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Inputs */
+
+.input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 20px;
+    border-radius: 25px;
+    border: 1px solid #d5dfd6;
+    font-size: 15px;
+}
+
+/* Button */
+
+.button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #0f2f1c, #2d5e36);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}

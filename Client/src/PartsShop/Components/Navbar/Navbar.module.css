@@ -1,0 +1,144 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid #e4eee4;
+  box-shadow: 0 8px 24px rgba(24, 45, 24, 0.06);
+  box-sizing: border-box;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: fit-content;
+}
+
+.logoIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1a2e1a, #2f5a35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px rgba(26, 46, 26, 0.18);
+}
+
+.logoIcon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brandTitle {
+  font-size: 17px;
+  font-weight: 800;
+  color: #1a2e1a;
+  letter-spacing: -0.3px;
+}
+
+.brandSub {
+  font-size: 12px;
+  color: #6a7a6a;
+  font-weight: 500;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.navLink {
+  padding: 10px 15px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4c5d4c;
+  transition: all 0.2s ease;
+}
+
+.navLink:hover {
+  background: #eef6ee;
+  color: #1a2e1a;
+}
+
+.active {
+  background: linear-gradient(135deg, #e8f6ea, #edf8ef);
+  color: #1a2e1a;
+  box-shadow: inset 0 0 0 1px #d7ead9;
+}
+
+@media (max-width: 992px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 18px;
+  }
+
+  .navLinks {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 14px;
+  }
+
+  .brandTitle {
+    font-size: 16px;
+  }
+
+  .brandSub {
+    font-size: 11px;
+  }
+
+  .navLink {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+
+  .logoIcon {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  padding: 8px 14px;
+  background: #2f5a35;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.logoutBtn:hover {
+  background: #1f3e24;
+}
