@@ -1,22 +1,16 @@
+# Environment files
+.env
+Server/.env
+Client/.env
+
 # Dependencies
 node_modules/
-Client/node_modules/
-Server/node_modules/
 
-# Environment variables
-.env
-Client/.env
-Server/.env
-
-# Logs
-npm-debug.log*
-
-# Build folders
-build/
+# Build output
 dist/
 
-# VS Code
-.vscode/
+# Logs
+*.log
 
 # OS files
 .DS_Store
