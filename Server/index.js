@@ -2,6 +2,9 @@
 const express = require("express");
 const dns = require("node:dns");
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
+const dotenv = require("dotenv");
+dotenv.config();
+
 const mongoose = require("mongoose");
 const cors = require("cors");
 const multer = require("multer");
@@ -19,8 +22,9 @@ app.use(express.static("public"));
 
 
 // -------------------- Database Connection --------------------
-mongoose
-    .connect("mongodb+srv://farha:farha@cluster0.ju54yl9.mongodb.net/db_mainproject")
+console.log(process.env.MONGO_URI);
+mongoose.connect(process.env.MONGO_URI)
+    // .connect("mongodb+srv://farha:farha@cluster0.ju54yl9.mongodb.net/db_mainproject")
     .then(() => console.log("✅ MongoDB connected successfully"))
     .catch((err) => {
         console.error("❌ MongoDB connection error:", err.message);

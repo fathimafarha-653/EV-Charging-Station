@@ -1,6 +1,6 @@
 import axios from 'axios';
 import React, { useEffect, useState } from 'react';
-import style from './ViewBooking.module.css';
+import style from './viewBooking.module.css';
 
 const ViewBooking = () => {
   const [booking, setBooking] = useState([]);

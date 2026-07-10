@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import style from './Myprofile.module.css';
+import style from './MyProfile.module.css';
 import axios from 'axios';
 
 const MyProfile = () => {

@@ -1,0 +1,58 @@
+name: MERN CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: 22
+
+    ##################################
+    # Backend
+    ##################################
+
+    - name: Install Backend Dependencies
+      working-directory: ./Server
+      run: npm install
+
+    - name: Build Backend Docker Image
+      run: docker build -t ev-backend ./Server
+
+    ##################################
+    # Frontend
+    ##################################
+
+    - name: Install Frontend Dependencies
+      working-directory: ./Client
+      run: npm install
+
+    - name: Build React App
+      working-directory: ./Client
+      run: npm run build
+
+    - name: Build Frontend Docker Image
+      run: docker build -t ev-frontend ./Client
+
+    ##################################
+    # Success
+    ##################################
+
+    - name: Pipeline Completed
+      run: echo "CI Pipeline completed successfully!"

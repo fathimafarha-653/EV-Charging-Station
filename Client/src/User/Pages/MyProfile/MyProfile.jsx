@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
-import style from "./MyProfile.module.css";
+import style from "./Myprofile.module.css";
 
 const MyProfile = () => {
 
