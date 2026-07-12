@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
-import style from "./AdminDashboard.module.css";
+import style from "./AdminDashBoard.module.css";
 
 const AdminDashboard = () => {
 
